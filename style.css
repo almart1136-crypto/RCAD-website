@@ -842,3 +842,71 @@ a.contact-value:hover { color: #ff8b93; }
   .thank-you-actions { flex-direction: column; }
   .thank-you-actions .btn { width: 100%; }
 }
+/* ===== SERVICES PAGE PACKAGE DETAILS ===== */
+.package-detail {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+}
+.package-detail-head { margin-bottom: 2rem; }
+.package-lead { font-size: 1.05rem; color: var(--text-muted); max-width: 800px; }
+
+.package-detail-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr; /* Creates the two-column layout */
+  gap: 3rem;
+  align-items: start;
+}
+
+.pricing-table {
+  background: var(--bg-0);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+.pricing-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+.pricing-table th, .pricing-table td {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.pricing-table th { color: var(--text-muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.pricing-table td:last-child { text-align: right; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .package-detail { padding: 1.5rem; }
+  .package-detail-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+/* ===== QUICK COMPARISON CARDS ===== */
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: -2rem; /* Pulls it up slightly over the hero section */
+  position: relative;
+  z-index: 2;
+}
+.compare-card {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.compare-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--red-line);
+}
+.compare-from { font-size: 1.25rem; font-weight: 700; color: var(--red-hover); margin: 0.5rem 0 0.25rem; }
+.compare-sub { font-size: 0.9rem; color: var(--text-muted); margin: 0; }
+
+@media (max-width: 900px) {
+  .compare-grid { grid-template-columns: 1fr; margin-top: 0; }
+}
