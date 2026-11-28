@@ -30,13 +30,13 @@
       <span class="logo-text">River City Auto Detail</span>
     </a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-       <nav class="site-nav" aria-label="Main navigation">
+    <nav class="site-nav" aria-label="Main navigation">
       <ul class="nav-list">
         <li><a href="/">Home</a></li>
         <li class="has-dropdown">
           <button class="dropdown-btn" aria-expanded="false">Services ▾</button>
           <ul class="dropdown">
-            <li><a href="/services">Packages &amp; Pricing</a></li>
+            <li><a href="/services" aria-current="page">Packaging &amp; Pricing</a></li>
             <li><a href="/dealershipdetailing">Dealership Detailing</a></li>
             <li><a href="/fleetdetailing">Fleet Detailing</a></li>
             <li><a href="/paintcorrection">Paint Correction</a></li>
@@ -53,11 +53,11 @@
 </header>
 
 <!-- ===== PAGE HERO ===== -->
-<section class="page-hero">
+<section class="page-hero" style="padding: 4rem 0; background: var(--bg-1); border-bottom: 1px solid var(--line);">
   <div class="container">
     <p class="eyebrow">Packages &amp; Pricing</p>
     <h1>Auto Detailing Packages in Grand Rapids, MI</h1>
-    <p class="hero-sub">Three clear options. No surprises. Pick the detail that fits your vehicle — or call and we'll help you decide.</p>
+    <p class="hero-sub" style="max-width: 800px;">Three clear options. No surprises. Pick the detail that fits your vehicle — or call and we'll help you decide.</p>
     <div class="hero-buttons">
       <a href="/book-appointment" class="btn btn-primary">Book Appointment</a>
       <a href="tel:+16164854306" class="btn btn-secondary">Call 616-485-4306</a>
@@ -66,12 +66,13 @@
 </section>
 
 <!-- ===== QUICK COMPARISON BAR ===== -->
-<section class="section" style="padding-top: 0;">
+<section class="section" style="padding-top: 4rem; padding-bottom: 3rem;">
   <div class="container">
     <div class="compare-grid">
       <a href="#vip" class="compare-card">
         <p class="eyebrow">Most Complete</p>
         <h3>VIP Detail</h3>
+		
         <p class="compare-from">From $310</p>
         <p class="compare-sub">Inside + outside, full reset</p>
       </a>
@@ -265,7 +266,7 @@
     <div>
       <h4>Services</h4>
       <ul class="footer-links">
-        <li><a href="/services">Packages &amp; Pricing</a></li>
+        <li><a href="/services">Packaging &amp; Pricing</a></li>
         <li><a href="/dealershipdetailing">Dealership Detailing</a></li>
         <li><a href="/fleetdetailing">Fleet Detailing</a></li>
         <li><a href="/paintcorrection">Paint Correction</a></li>
