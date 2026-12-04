@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secure Your Appointment | River City Auto Detail</title>
+<meta name="description" content="Pay your $50 deposit to lock in your detailing appointment at River City Auto Detail.">
+<meta name="robots" content="noindex, nofollow"> <!-- Keeps this page out of Google Search -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MC75MN6T');</script>
+
+<!-- Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18034232517"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18034232517');</script>
+</head>
+<body>
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MC75MN6T" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo-link" aria-label="River City Auto Detail home">
+      <img src="https://cdn.prod.website-files.com/685dc4286c070b0adb7786d8/6925f3d632eac3bb20110d4e_River%20City%20Detail.png" alt="River City Auto Detail logo" width="60" height="60">
+      <span class="logo-text">River City Auto Detail</span>
+    </a>
+  </div>
+</header>
+
+<!-- ===== DEPOSIT SECTION ===== -->
+<section class="section" style="min-height: 75vh; display: flex; align-items: center; background: var(--bg-1);">
+  <div class="container" style="max-width: 600px; text-align: center;">
+    
+    <div style="background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 3rem 2rem; box-shadow: var(--shadow-lg);">
+      
+      <!-- Icon or Checkmark -->
+      <div style="width: 64px; height: 64px; border-radius: 50%; background: var(--red-soft); color: var(--red-hover); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 2rem; border: 1px solid var(--red-line);">
+        ✓
+      </div>
+
+      <h1 style="font-size: clamp(1.8rem, 4vw, 2.4rem); margin-bottom: 1rem;">You're almost booked!</h1>
+      
+      <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.6; margin-bottom: 2rem;">
+        To officially lock in your appointment time, please pay the <strong>$50 deposit</strong> below. 
+        <br><br>
+        <em>(This deposit will be subtracted from your final balance. If you prefer to pay in full to save 10%, you can do that during checkout).</em>
+      </p>
+
+      <!-- STRIPE BUTTON -->
+      <a href="https://buy.stripe.com/cNicN5aSNgeq4Y21sP2Nq00" class="btn btn-primary btn-block" style="font-size: 1.1rem; padding: 1rem;">
+        Pay $50 Deposit Now
+      </a>
+
+      <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 1.5rem;">
+        Secure checkout powered by Stripe. You will receive an email receipt immediately after payment.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SIMPLE FOOTER ===== -->
+<footer class="site-footer" style="padding: 2rem 0;">
+  <div class="container" style="text-align: center;">
+    <p style="margin: 0; color: var(--text-dim); font-size: 0.9rem;">© <span id="year"></span> River City Auto Detail. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
